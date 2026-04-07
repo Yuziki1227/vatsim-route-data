@@ -1,0 +1,23 @@
+Custom Non-Commercial License
+
+Copyright (c) 2026
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this repository and its contents (the "Data"), to use, copy, modify, and
+share the Data for personal, educational, and research purposes only.
+
+Conditions:
+1. The Data may not be used for commercial purposes.
+2. The Data may not be sold, sublicensed, or redistributed as part of a paid product or service.
+3. Any redistribution of the Data must retain this license notice.
+4. Users of the Data are responsible for ensuring that their use complies with
+   applicable laws, platform rules, and third-party rights.
+
+Disclaimer:
+The Data is provided "as is", without warranty of any kind, express or implied,
+including but not limited to the warranties of accuracy, completeness, fitness
+for a particular purpose, and non-infringement. In no event shall the repository
+maintainer be liable for any claim, damages, or other liability arising from,
+out of, or in connection with the Data or the use of the Data.
+
+This project is not affiliated with or endorsed by VATSIM.
